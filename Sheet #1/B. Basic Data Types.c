@@ -51,13 +51,18 @@
 int main()
 {
     int a;
-    long int b;
+    long long b;
     char c;
     float d;
     double e;
 
-    scanf("%d %ld %c %f %lf", &a, &b, &c, &d, &e);
-    printf("%d\n%ld\n%c\n%f\n%lf", a, b, c, d, e);
+    scanf("%d %lld %c %f %lf", &a, &b, &c, &d, &e);
+
+    printf("%d\n", a);
+    printf("%lld\n", b);
+    printf("%c\n", c);
+    printf("%g\n", d);
+    printf("%g\n", e);
 
     return 0;
 }
